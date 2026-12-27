@@ -1,0 +1,21 @@
+OrderID,OrderDate,DeliveryDate,CustomerID,CustomerName,City,Country,PostalCode,CountryCode,Cost,Sales,Quantity,Discount,DeliveryCost,CourseName,CuisineName,StarterName,DesertName,Drink,Sides
+54-366-6861,2020-06-15,2020-03-26,72-055-7985,Laney Fadden,Daruoyan,China,993-0031,CN,125.0,187.5,2,20.0,60.51,Greek salad,Greek,Olives,Greek yoghurt,Athens White wine,Tapas
+63-761-3686,2020-08-25,2020-07-17,65-353-0657,Giacopo Bramich,Ongjin,North Korea,216282,KP,235.0,352.5,1,15.0,96.75,Bean soup,Italian,Flatbread,Ice cream,Corfu Red Wine,Potato salad
+65-351-6434,2021-08-17,2020-04-24,90-876-6799,Lia Bonar,Quince Mil,Peru,663246,PE,75.0,112.5,3,10.52,36.37,Pizza,Italian,Minestrone,Cheesecake,Italian Coffee,Bruschetta
+36-917-2834,2021-08-14,2020-04-13,73-873-4827,Merrill Baudon,Susaki,Japan,987-0352,JP,220.0,330.0,3,11.23,5.49,Carbonara,Turkish,Tomato bread,Affogato,Roma Red wine,Focaccia
+86-114-9232,2020-12-20,2021-02-02,80-927-5246,Tasia Fautly,Tobruk,Libya,351 01,LY,320.0,480.0,2,51.05,63.64,Kabasa,Greek,Falafel,Turkish yoghurt,Ankara White Wine,Meatballs
+67-709-5581,2020-03-01,2020-01-13,77-111-2020,Angel Veschambre,Rafael Hernandez Ochoa,Mexico,93995,MX,210.0,315.0,1,89.84,5.04,Shwarma,Italian,Hummus,Baklava,Turkish Coffee,Fries
+80-076-4032,2021-10-04,2019-10-26,10-341-4047,Sheilah Maestro,Belozerskoye,Russia,641360,RU,310.0,465.0,2,17.4,56.95,Greek salad,Italian,Olives,Greek yoghurt,Athens White wine,Tapas
+56-271-4185,2021-10-09,2020-12-27,83-800-4789,Audie Willcocks,Povoa do Valado,Portugal,3810-760,PT,225.0,337.5,3,91.41,91.05,Bean soup,Turkish,Flatbread,Ice cream,Corfu Red Wine,Potato salad
+43-052-9931,2021-12-27,2021-04-16,89-896-4591,Mart Malsher,Galbshtadt,Russia,692769,RU,190.0,285.0,2,9.71,86.28,Pizza,Greek,Minestrone,Cheesecake,Italian Coffee,Bruschetta
+15-663-0481,2020-03-05,2021-11-13,21-282-1343,Magdalen Lacheze,Fuyang,China,649-6326,CN,98.0,147.0,1,80.34,31.34,Carbonara,Italian,Tomato bread,Affogato,Roma Red wine,Focaccia
+23-582-1221,2019-07-20,2019-11-28,04-699-2162,Margarita Mancktelow,Pindiga,Nigeria,33619,NG,168.27,252.41,3,54.08,85.08,Kabasa,Italian,Falafel,Turkish yoghurt,Ankara White Wine,Meatballs
+61-057-1975,2022-06-26,2021-04-17,72-013-3529,Ashil Brogini,Wakayama-shi,Japan,649-6326,JP,101.6,152.4,3,98.01,25.98,Shwarma,Turkish,Hummus,Baklava,Turkish Coffee,Fries
+87-599-0366,2020-12-03,2022-01-07,09-688-8521,Arthur Mathewson,Qingshan,China,353715,CN,93.13,139.7,2,99.24,96.84,Greek salad,Greek,Olives,Greek yoghurt,Athens White wine,Tapas
+85-795-3011,2022-04-13,2020-07-05,08-390-4691,Ennis Dungate,Pueblo Viejo,Panama,351 01,PA,44.57,66.86,1,30.0,31.22,Bean soup,Italian,Flatbread,Ice cream,Corfu Red Wine,Potato salad
+08-270-7581,2020-08-22,2020-03-17,56-479-7571,Tiffani Halstead,Chelbasskaya,Russia,353715,RU,91.84,137.76,2,37.04,88.76,Pizza,Italian,Minestrone,Cheesecake,Italian Coffee,Bruschetta
+05-410-4163,2020-09-30,2021-11-27,75-558-6855,Roddie Winterbotham,Leticia,Colombia,910008,CO,133.17,199.76,3,24.0,63.21,Carbonara,Turkish,Tomato bread,Affogato,Roma Red wine,Focaccia
+82-639-1298,2019-09-04,2022-10-14,09-710-7305,Pincas Stearn,Bielefeld,Germany,33619,DE,52.08,78.12,2,10.0,17.25,Kabasa,Greek,Falafel,Turkish yoghurt,Ankara White Wine,Meatballs
+81-875-5053,2021-04-29,2019-12-03,81-678-3234,Tony Crabtree,Kuzhu,China,993-0032,CN,83.99,125.99,1,53.53,39.3,Shwarma,Italian,Hummus,Baklava,Turkish Coffee,Fries
+69-780-6998,2020-04-14,2022-04-06,83-988-2186,Tamarah Filasov,Kertamukti,Indonesia,1110210,ID,69.38,104.07,3,23.0,53.56,Greek salad,Italian,Olives,Greek yoghurt,Athens White wine,Tapas
+45-989-0711,2020-04-24,2019-12-29,66-386-4902,Pen Pruce,Yeghegnut,Armenia,1557174,AM,119.8,179.7,3,73.09,28.6,Bean soup,Turkish,Olives,Ice cream,Corfu Red Wine,Potato salad

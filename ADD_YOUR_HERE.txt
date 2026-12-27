@@ -1,0 +1,5 @@
+Add before pushing to GitHub:
+1. little_lemon_db.mwb (MySQL Workbench model)
+2. Little Lemon Analytics.twbx (Tableau workbook)
+3. ER_diagram.png (Workbench screenshot)
+4. Tableau dashboard screenshots
